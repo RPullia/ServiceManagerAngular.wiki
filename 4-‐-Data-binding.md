@@ -28,6 +28,29 @@ Data binding is a fundamental feature in Angular that allows you to establish a 
    <button (click)="onClick()">Click me</button>
    ```
 
+   In Angular, `$event` is a reserved variable used to pass data from an HTML event (such as a click, input, etc.) to the event handler within the 
+   template. When using event binding in Angular, you can pass `$event` as an argument to the component method called when the event occurs.
+
+   For example, if you want to handle a click event on an HTML element and you want to access the event object within the component, you can do it like 
+   this:
+
+   ```html
+    <button (click)="onClick($event)">Click Here</button>
+   ```
+
+   In the associated TypeScript component:
+
+   ```typescript
+     onClick(event: MouseEvent) {
+      // Use the event object (event) here
+     }
+   ```
+
+   So, `$event` contains the specific event object associated with the action that triggered the event. For instance, if it's a click event, `$event` 
+   will 
+   contain an object of type `MouseEvent`, while if it's an input event, `$event` will contain an object of type `InputEvent`, and so on. By using 
+   `$event`, you can access all properties and methods of the event object, such as the mouse pointer position, the text entered in an input field, etc.
+
 4. **Two-way Binding (`[()]`)**:
    Two-way data binding allows you to bind both the data model and the UI element, so that changes in one are automatically reflected in the other. It combines property binding and event binding.
 
