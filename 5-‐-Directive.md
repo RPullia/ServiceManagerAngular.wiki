@@ -1,4 +1,4 @@
-#Angular Directives
+# Angular Directives
 
 Angular directives are powerful components of Angular framework that allow you to extend the HTML vocabulary in your web application. They are special markers on DOM elements (such as attributes, elements, CSS classes, and comments) that tell Angular to attach a specified behavior to that DOM element or transform it into a new HTML template snippet. Directives can be categorized into three types: 
 
