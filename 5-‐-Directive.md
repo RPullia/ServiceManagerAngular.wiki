@@ -1,4 +1,4 @@
-**Angular Directives**
+#Angular Directives
 
 Angular directives are powerful components of Angular framework that allow you to extend the HTML vocabulary in your web application. They are special markers on DOM elements (such as attributes, elements, CSS classes, and comments) that tell Angular to attach a specified behavior to that DOM element or transform it into a new HTML template snippet. Directives can be categorized into three types: 
 
@@ -39,7 +39,7 @@ In the example above, `app-custom-component` represents a component directive, `
 
 Creating a directive in Angular involves creating a TypeScript class that implements the `Directive` decorator provided by Angular. Directives allow you to attach behavior to elements in the DOM or to create reusable components. Here's a step-by-step guide on how to create a directive in Angular:
 
-### 1. Create a New Directive
+## 1. Create a New Directive
 
 First, use the Angular CLI to generate a new directive:
 
